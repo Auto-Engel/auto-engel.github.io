@@ -30,3 +30,13 @@ footer a{color:#fff;margin:0 .5rem}
 .legal p,.legal li{max-width:760px}
 address{font-style:normal}
 @media(max-width:520px){html{font-size:16px}header h1{font-size:2.1rem}nav a{margin:0 .4rem}}
+header .ios{max-width:640px;margin:1.4rem auto 0;background:rgba(255,255,255,.12);border:1px solid rgba(245,179,1,.6);border-radius:12px;padding:.7rem 1rem;font-size:.98rem}
+header .ios a{color:var(--gold)}
+.hero{display:flex;align-items:center;justify-content:center;gap:2.2rem;max-width:1240px;margin:0 auto}
+.hero .mid{flex:0 1 640px}
+.ph{margin:0;text-align:center;flex:0 0 auto}
+.ph img{height:400px;width:auto;display:block;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35))}
+.ph.left img{transform:rotate(-4deg)}.ph.right img{transform:rotate(4deg)}
+.ph figcaption{color:var(--gold);font-size:.95rem;margin-top:.6rem;font-weight:600}
+@media(max-width:1000px){.hero{flex-wrap:wrap;gap:1.4rem}.hero .mid{order:-1;flex-basis:100%}.ph img{height:330px}}
+@media(max-width:520px){.ph img{height:260px}.ph.left img,.ph.right img{transform:none}}
