@@ -1,0 +1,32 @@
+:root{--navy:#0f1b3d;--blue:#1e3a8a;--gold:#f5b301;--ink:#1f2937;--muted:#5b6474;--bg:#f7f8fb;--card:#fff}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--blue)}
+header{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;padding:3.2rem 1.2rem 2.6rem;text-align:center}
+header .halo{font-size:3.2rem;line-height:1}
+header h1{margin:.4rem 0 .2rem;font-size:2.6rem;letter-spacing:.5px}
+header .slogan{color:var(--gold);font-size:1.25rem;font-style:italic;margin:0}
+header p.lead{max-width:640px;margin:1.2rem auto 0;font-size:1.08rem;opacity:.95}
+nav{background:var(--navy);text-align:center;padding:.6rem;position:sticky;top:0;z-index:5}
+nav a{color:#fff;text-decoration:none;margin:0 .7rem;font-size:.95rem;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+main{max-width:860px;margin:0 auto;padding:1.6rem 1.2rem 3rem}
+section{margin:2.2rem 0}
+h2{color:var(--blue);font-size:1.5rem;margin:0 0 .8rem;border-bottom:3px solid var(--gold);display:inline-block;padding-bottom:.15rem}
+h3{color:var(--navy);margin:1.4rem 0 .4rem;font-size:1.12rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--card);border-radius:14px;padding:1.1rem 1.2rem;box-shadow:0 2px 10px rgba(15,27,61,.08)}
+.card .ic{font-size:1.8rem}
+.card b{display:block;margin:.3rem 0 .2rem;color:var(--navy)}
+.card span{color:var(--muted);font-size:.95rem}
+.say{background:#fff8e1;border-left:5px solid var(--gold);border-radius:8px;padding:.7rem 1rem;margin:.5rem 0;font-style:italic}
+.note{background:#eef2ff;border-radius:12px;padding:1rem 1.2rem;color:#27304a}
+.principles{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem}
+.principles span{background:var(--navy);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.95rem}
+footer{background:var(--navy);color:#c9d1e6;text-align:center;padding:1.6rem 1rem;font-size:.9rem}
+footer a{color:#fff;margin:0 .5rem}
+.legal h2{display:block}
+.legal p,.legal li{max-width:760px}
+address{font-style:normal}
+@media(max-width:520px){html{font-size:16px}header h1{font-size:2.1rem}nav a{margin:0 .4rem}}
